@@ -12,7 +12,7 @@ The principle of the downloader is simple: it sends a multiple polygon-based que
 
 ### Initialize the local sqlite database
 
-You need to run once `scihub -c` in order to create an empty database for successive use. After that, a cronjob can be installed in order to collect data .zip file, manifest file and create the associate KML skeletons. The default name for the local database is `scihub.sqlite` but it can be overriden via command line option.
+You need to run once `scihub -c` in order to create an empty database for successive use. After that, a cronjob can be installed in order to collect data .zip files, manifest files and create the associate KML skeletons. The default name for the local database is `scihub.sqlite` but it can be overriden via command line option.
 
 ### Prepare a simple configuration file
 
