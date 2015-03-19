@@ -16,3 +16,27 @@ You need to run once `scihub -c` in order to create an empty database for succes
 
 ### Prepare a simple configuration file
 
+A simple configuration INI file can be created in the user's home directory (with the name `.scihub.cfg`). A global configuration file `/usr/local/etc/scihub.cfg` can also be used instead. Global and user settings will be merged if both files are present. A typical file will look like this:
+   ;
+   ; This is a comment block
+   ;
+   
+    [Polygons]
+    
+    polygon1 = POLYGON((15.819485626219 40.855620164394,16.445706329344 40.855620164394,16.445706329344 41.120994219991,15.819485626219 41.120994219991,15.819485626219 40.855620164394))
+    polygon2 = POLYGON((16.349232635497 40.791189284951,16.909535369872 40.791189284951,16.909535369872 41.131338714384,16.349232635497 41.131338714384,16.349232635497 40.791189284951))
+    
+    [Types]
+    
+    type1 = SLC
+    type2 = GRD
+    
+    [Directions]
+    
+    direction1 = Descending
+    direction2 = Ascending
+    
+    [Authentication]
+    username = XXXXXXXX
+    password = YYYYYYY
+
