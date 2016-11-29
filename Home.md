@@ -41,4 +41,4 @@ A simple configuration INI file can be created in the user's home directory (wit
     username = XXXXXXXX
     password = YYYYYYY
 
-Currently the configuration file can be used to issue a limited subset of possible queries. Basically, each query selects a polygon, direction and type of product. This will be possibly extended to include all types of specifications to select frames available in the rolling archive.
+Currently the configuration file can be used to issue a limited subset of possible queries. Basically, each query selects a polygon, direction and type of product. This will be possibly extended to include all types of specifications to select frames available in the rolling archive. The polygon specification uses WKT syntax and can be easily done by using `ogrinfo` or using a simple bounding box (i.e. `POLYGON(x_min y_min,x_max y_min,x_max y_max,x_min y_max,x_min y_min)`)
