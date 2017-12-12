@@ -16,7 +16,7 @@ You need to run once `scihub -c` in order to create an empty database for succes
 
 ### Prepare a simple configuration file
 
-A simple configuration INI file can be created in the user's home directory (with the name `.scihub.cfg`). A global configuration file `/usr/local/etc/scihub.cfg` can also be used instead. Global and user settings will be merged if both files are present. A typical file will look like this:
+A simple configuration INI file can be created in the user's home directory (with the name `.scihub.cfg`). A global configuration file `/usr/local/etc/scihub.cfg` can also be used instead. Global and user settings will be merged if both files are present. A typical file will looks like this:
 
     ;
     ; This is a comment block
@@ -36,9 +36,15 @@ A simple configuration INI file can be created in the user's home directory (wit
     
     direction1 = Descending
     direction2 = Ascending
-    
+
+    [Directories]
+
+    directory1 = /some/path
+    directory2 = /some/other/path
+
     [Authentication]
     username = XXXXXXXX
     password = YYYYYYY
 
 Currently the configuration file can be used to issue a limited subset of possible queries. Basically, each query selects a polygon, direction and type of product. This will be possibly extended to include all types of specifications to select frames available in the rolling archive. The polygon specification uses WKT syntax and can be easily found by using `ogrinfo` on an existing vector file or by using a simple bounding box (i.e. `POLYGON(x_min y_min,x_max y_min,x_max y_max,x_min y_max,x_min y_min)`) on a known region of the world.
+A `[General]` section can be used to provide useful defaults for all queries.
