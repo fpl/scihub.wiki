@@ -2,7 +2,7 @@
 
 ## Overview
 
-This script permits downloading Sentinel satellite imagery from the [ESA Science Hub](https://scihub.esa.int/). The script uses a simple [Sqlite](http://www.sqlite.org/) local database to store useful information about imagery and even a simple configuration file in the classical INI file format for general settings. It is not thought as a general download tool (at least currently), but it is much more flexible than the proposed shell scripts based on wget/curl as pointed in ESA documentation. Note that this script is written and tested under Python 2.x and is heavily based on a few add-on packages, that you should install before use.
+This script permits downloading Sentinel satellite imagery from the [Copernicus Science Hub](https://scihub.copernicus.eu/). The script uses a simple [Sqlite](http://www.sqlite.org/) local database to store useful information about imagery and even a simple configuration file in the classical INI file format for general settings. It is not thought as a general download tool (at least currently), but it is much more flexible than the proposed shell scripts based on wget/curl as pointed in ESA documentation. Note that this script is written and tested under Python 2.x and is heavily based on a few add-on packages, that you should install before use.
 
 ## Getting started
 
